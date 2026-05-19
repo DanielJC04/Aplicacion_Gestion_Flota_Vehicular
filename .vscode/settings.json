@@ -1,0 +1,11 @@
+{
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "target/classes",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.configuration.runtimes": [],
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true
+  }
+}
