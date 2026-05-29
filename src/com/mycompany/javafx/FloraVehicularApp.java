@@ -57,6 +57,9 @@ public class FloraVehicularApp extends Application implements AlertaObserver {
         applyTheme();
         stage.setTitle("Sistema de Gestión de Flota de Vehículos");
         stage.setScene(scene);
+        // Abrir la aplicación en pantalla completa / maximizada
+        stage.setMaximized(true);
+        stage.setFullScreen(true);
         stage.show();
 
         // Suscribirse a cambios en vehículos para refrescar el panel superior

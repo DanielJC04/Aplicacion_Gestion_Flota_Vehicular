@@ -36,8 +36,6 @@ public class DialogoNuevoVehiculo extends Stage {
 
     private void initUI() {
         setTitle("Registrar Nuevo Vehículo");
-        setWidth(600);
-        setHeight(700);
 
         GridPane grid = new GridPane();
         grid.setPadding(new Insets(20));
@@ -193,6 +191,9 @@ public class DialogoNuevoVehiculo extends Stage {
         // Aplicar tema actual a este diálogo
         com.mycompany.javafx.ThemeManager.applyToScene(scene);
         setScene(scene);
+        // Mostrar el diálogo maximizado (pantalla completa relativa)
+        setResizable(true);
+        setMaximized(true);
     }
 
     private void guardarVehiculo(ComboBox<Marca> cbMarca, TextField txtModelo, Spinner<Integer> spAnio,

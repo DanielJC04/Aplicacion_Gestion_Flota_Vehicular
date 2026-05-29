@@ -36,8 +36,6 @@ public class DialogoNuevoSeguro extends Stage {
 
     private void initUI() {
         setTitle("Registrar Seguro");
-        setWidth(600);
-        setHeight(550);
 
         GridPane grid = new GridPane();
         grid.setPadding(new Insets(20));
@@ -96,17 +94,24 @@ public class DialogoNuevoSeguro extends Stage {
             final String filter = text == null ? "" : text.toLowerCase();
             final String marcaSel = cbMarca.getValue();
             filteredVehiculos.setPredicate(v -> {
-                if (v == null) return false;
+                if (v == null)
+                    return false;
                 if (marcaSel != null && !"Todas".equalsIgnoreCase(marcaSel)) {
-                    if (v.getMarca() == null || v.getMarca().getNombre() == null) return false;
-                    if (!v.getMarca().getNombre().equalsIgnoreCase(marcaSel)) return false;
+                    if (v.getMarca() == null || v.getMarca().getNombre() == null)
+                        return false;
+                    if (!v.getMarca().getNombre().equalsIgnoreCase(marcaSel))
+                        return false;
                 }
-                if (filter.isEmpty()) return true;
-                if (v.getPlaca() != null && v.getPlaca().toLowerCase().contains(filter)) return true;
+                if (filter.isEmpty())
+                    return true;
+                if (v.getPlaca() != null && v.getPlaca().toLowerCase().contains(filter))
+                    return true;
                 if (v.getMarca() != null && v.getMarca().getNombre() != null
-                        && v.getMarca().getNombre().toLowerCase().contains(filter)) return true;
+                        && v.getMarca().getNombre().toLowerCase().contains(filter))
+                    return true;
                 if (v.getModelo() != null && v.getModelo().getNombre() != null
-                        && v.getModelo().getNombre().toLowerCase().contains(filter)) return true;
+                        && v.getModelo().getNombre().toLowerCase().contains(filter))
+                    return true;
                 return false;
             });
         };
@@ -210,6 +215,9 @@ public class DialogoNuevoSeguro extends Stage {
         Scene scene = new Scene(scroll);
         ThemeManager.applyToScene(scene);
         setScene(scene);
+        // Mostrar el diálogo maximizado (pantalla completa relativa)
+        setResizable(true);
+        setMaximized(true);
     }
 
     private void guardarSeguro(ComboBox<VehiculoEntity> cbVehiculo, ComboBox<String> cbCompania,

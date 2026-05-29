@@ -41,6 +41,12 @@ public class FloraVehicularService {
         marcaRepo.save(new Marca("BMW", "Alemania", "Marca de lujo"));
         marcaRepo.save(new Marca("Mercedes-Benz", "Alemania", "Marca de transporte"));
         marcaRepo.save(new Marca("Volvo", "Suecia", "Marca de transportes pesados"));
+        // Marcas adicionales solicitadas
+        marcaRepo.save(new Marca("Chevrolet", "USA", "Marca estadounidense con amplia gama"));
+        marcaRepo.save(new Marca("Fiat", "Italia", "Marca italiana de autos compactos y urbanos"));
+        marcaRepo.save(new Marca("Lamborghini", "Italia", "Fabricante de superdeportivos de lujo"));
+        marcaRepo.save(new Marca("Bugatti", "Francia", "Fabricante de hipercoches exclusivos"));
+        marcaRepo.save(new Marca("Ferrari", "Italia", "Icono italiano de automóviles deportivos"));
     }
 
     // ==== GESTIÓN DE VEHÍCULOS ====
