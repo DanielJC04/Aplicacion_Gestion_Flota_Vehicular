@@ -13,6 +13,7 @@ com\mycompany\Main.class
 com\mycompany\model\entities\Modelo.class
 com\mycompany\persistence\DB.class
 com\mycompany\model\decorator\VehiculoTransporte.class
+com\mycompany\javafx\ThemeManager.class
 com\mycompany\persistence\repository\VehiculoChangeListener.class
 com\mycompany\javafx\PanelDashboard$1.class
 com\mycompany\javafx\DialogoNuevoMantenimiento.class
